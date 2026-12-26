@@ -46,10 +46,10 @@ Don't use anything stronger. A full bottle of gel with no improvement means more
 
 | Date | What was done | Result |
 |---|---|---|
-| 2026-12-24 to 2026-12-26 (approx.) | One full bottle of Liquid-Plumr "Maxx" over two days | No improvement |
+| 2026-12-25 to 2026-12-26 | One full bottle of Liquid-Plumr "Maxx" over two days | No improvement |
+| 2026-12-26 | Checked the other drains in the house | None are slow, so the clog is probably in the shower's own trap or branch line |
 
 ## Still to find out
-- Are any other drains slow or gurgling?
 - Did it slow down gradually (typical of hair) or suddenly?
 - Can the trap be reached from a basement or crawl space?
 
