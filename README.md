@@ -7,6 +7,7 @@ Home repairs and maintenance: what went wrong, what was tried, and what worked.
 | Task | Status | Next step |
 |---|---|---|
 | [Slow shower drain](shower-drain/shower-drain.md) | Open | Flush, then pull hair with a plastic tool |
+| [Expired tea](expired-tea/expired-tea.md) | Open | Inspect each box, then drink or toss |
 
 ## Layout
 - `<task>/<task>.md`: one folder per task, with a guide of the same name
