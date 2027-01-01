@@ -1,6 +1,6 @@
 # Slow shower drain (main floor)
 
-**Status:** Open. Next step: flush, then pull the hair out by hand.
+**Status:** Fixed, monitoring (reported 2027-01-01). Clog pulled out by hand with pliers. If it slows again, repeat that first, then use the plastic tool or drum snake.
 
 ## Short version
 Don't use anything stronger. A full bottle of gel with no improvement means more chemical is unlikely to help, and mixing products can release toxic gas. Remove the clog mechanically: a plastic hair tool first, then a hand drum snake.
@@ -48,6 +48,7 @@ Don't use anything stronger. A full bottle of gel with no improvement means more
 |---|---|---|
 | 2026-12-25 to 2026-12-26 | One full bottle of Liquid-Plumr "Maxx" over two days | No improvement |
 | 2026-12-26 | Checked the other drains in the house | None are slow, so the clog is probably in the shower's own trap or branch line |
+| By 2027-01-01 (exact day not recorded) | Opened the drain at the original, old-style hair catch and pulled out a clog with pliers | Seems resolved. Not known yet how long it will hold |
 
 ## Still to find out
 - Did it slow down gradually (typical of hair) or suddenly?

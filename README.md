@@ -6,7 +6,7 @@ Home repairs and maintenance: what went wrong, what was tried, and what worked.
 
 | Task | Status | Next step |
 |---|---|---|
-| [Slow shower drain](shower-drain/shower-drain.md) | Open | Flush, then pull hair with a plastic tool |
+| [Slow shower drain](shower-drain/shower-drain.md) | Fixed, monitoring | Watch for slowing; if it returns, pull the clog at the hair catch again |
 | [Expired tea](expired-tea/expired-tea.md) | Open | Inspect each box, then drink or toss |
 | [Wire shelf bracket](shelf-bracket/shelf-bracket.md) | Working | Check every tab is fastened, then load the shelf |
 
